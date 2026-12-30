@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T02:57:02.344864+00:00",
+  "current": {
+    "version": 20261230,
+    "url": "https://packs.octile.eu.cc/packs/octile-pack-20261230.opk",
+    "sha256": "21f5edfc125e0aabe79cf6718e4034c8e57b535c3063e67f40d0a6f87b5d5a4c",
+    "size": 68356,
+    "mirrors": [],
+    "minAppVersionCode": 23,
+    "orderingId": "4e83c4bd",
+    "orderingVersion": "2026-12-30",
+    "orderingAuthority": "pack"
+  },
+  "revoked": [],
+  "signature": "IYqwyZEMfRUTeuaDe/SIZz5cwyFcKvSCXRLCf1XPuYF4OtlynnsBd3KZJHllzq+mxNewHn1JkTZGpdFKlFeiDw=="
+}
